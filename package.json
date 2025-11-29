@@ -1,0 +1,25 @@
+{
+  "name": "com.sggame.common.ui.next",
+  "version": "1.0.0",
+  "displayName": "SGGame-Common-UI-Next",
+  "description": "Common UI for Unity for v6+",
+  "unity": "2022.0",
+  "documentationUrl": "https://github.com/SGGames/sggamesdk-unity-common-ui-next",
+  "changelogUrl": "https://github.com/SGGames/sggamesdk-unity-common-ui-next",
+  "licensesUrl": "https://github.com/SGGames/sggamesdk-unity-common-ui-next",
+  "keywords": [
+    "common",
+    "ui",
+    "unity",
+    "sggame",
+    "sdk",
+    "next",
+    "unity-v6"
+  ],
+  "author": {
+    "name": "SGGame",
+    "email": "contact@sggame.us",
+    "url": "https://www.sggame.us"
+  },
+  "type": "library"
+}
